@@ -74,4 +74,5 @@ This project was created to understand Kubernetes controller mechanics and explo
 2. Filter deployments using labels
 3. Read configuration from a YAML file
 4. Introduce a CRD-based control mechanism
-5. Simulate node-level edge conditions
+5. Simulate node-level edge condition
+6. check the kubebcluster
